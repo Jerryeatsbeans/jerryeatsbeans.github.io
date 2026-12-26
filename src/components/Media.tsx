@@ -22,7 +22,7 @@ export default function Logo({ className = '', floating = false }: LogoProps) {
 
   return (
     <img
-      src="/images/logo.png"
+      src="/public/images/logo.png"
       alt="Bean Bowl Studios"
       onError={() => setFailed(true)}
       className={`${className} ${floating ? 'animate-float-slow' : ''}`}

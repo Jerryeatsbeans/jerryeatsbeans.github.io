@@ -14,7 +14,7 @@ const discord = 'https://discord.gg/vup4jcZguT'
 function Brand() {
   return (
     <a className="brand" href="/#top" aria-label="Bean Bowl Studios home">
-      <img src="/images/beanbowl-transparent.png" alt="" />
+      <img src="/public/images/beanbowl-transparent.png" alt="" />
       <span>bean bowl<span>studios</span></span>
     </a>
   )

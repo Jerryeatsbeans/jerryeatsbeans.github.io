@@ -1,3 +1,10 @@
+# Bean Bowl Studios
+
+GitHub Pages serves the repository root directly. Run `npm run build` after
+changing the site, and commit the updated root HTML files and `site-assets`
+alongside the source changes. The source HTML templates are in `pages/`.
+Use `npm run dev` for local development and `npm run preview` to preview a build.
+
 # React + TypeScript + Vite
 
 - [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)

@@ -27,12 +27,12 @@ function App() {
             </div>
             <div className="hero-art">
               <div className="hero-image">
-                <img src="/images/projects/nations-flag.png" alt="A flag overlooking a settlement in Jerry's Nations" />
+                <img src="/public/images/projects/nations-flag.png" alt="A flag overlooking a settlement in Jerry's Nations" />
                 <div className="hero-image-shade" />
                 <div className="hero-image-caption"><span>THE WORLDS WE MAKE</span><strong>More room<br />to play.</strong></div>
                 <span className="hero-image-number">01 / 03</span>
               </div>
-              <div className="hero-sticker" aria-hidden="true"><img src="/images/beanbowl-transparent.png" alt="" /><span>MADE FOR<br />ADVENTURE ✳</span></div>
+              <div className="hero-sticker" aria-hidden="true"><img src="/public/images/beanbowl-transparent.png" alt="" /><span>MADE FOR<br />ADVENTURE ✳</span></div>
               <div className="hero-card"><span>✳</span><div><strong>PLAY YOUR WAY</strong><small>There’s always more to discover.</small></div></div>
             </div>
           </div>
@@ -71,7 +71,7 @@ function App() {
         <section id="about" className="about section-pad">
           <div className="container about-grid">
             <div className="about-visual">
-              <img src="/images/projects/nations-citizens.png" alt="A conversation with a citizen in Jerry's Nations" loading="lazy" />
+              <img src="/public/images/projects/nations-citizens.png" alt="A conversation with a citizen in Jerry's Nations" loading="lazy" />
               <div className="about-stamp"><span>SMALL STUDIO</span><strong>BIG<br />WORLDS.</strong><span>✳ SINCE 2023 ✳</span></div>
               <span className="image-label">A LITTLE LOOK INSIDE OUR WORLDS ↗</span>
             </div>
@@ -106,7 +106,7 @@ function App() {
         <section id="community" className="community">
           <div className="container community-inner">
             <div className="community-copy"><p className="section-kicker"><span>04 / BETTER TOGETHER</span> <span>✳</span></p><h2>There’s room<br />in the <em>bowl.</em></h2><p>Share your builds, follow what we’re making, and meet the people who make this community special.</p><a className="button button-lime" href={discord}>Join us on Discord <span aria-hidden="true">↗</span></a></div>
-            <div className="community-mark" aria-hidden="true"><span>GOOD PEOPLE. GREAT WORLDS.</span><img src="/images/beanbowl-transparent.png" alt="" /><strong>COME AS YOU ARE ✳</strong></div>
+            <div className="community-mark" aria-hidden="true"><span>GOOD PEOPLE. GREAT WORLDS.</span><img src="/public/images/beanbowl-transparent.png" alt="" /><strong>COME AS YOU ARE ✳</strong></div>
           </div>
         </section>
       </main>

@@ -7,21 +7,21 @@ import citizenUI from '../assets/citizenUI.png'
 
 const nations = 'https://www.curseforge.com/minecraft-bedrock/addons/jerrys-nations'
 const artGallery = [
-  { src: '/images/portfolio/art-village.png', alt: "Village houses from Jerry's Nations", caption: 'Custom Workbenches' },
-  { src: '/images/portfolio/art-farm-market.png', alt: "Farm and market stands from Jerry's Nations", caption: 'Market' },
-  { src: '/images/portfolio/art-nation-box.png', alt: "Nation block from Jerry's Nations", caption: 'Custom Blocks' },
-  { src: '/images/portfolio/art-market.png', alt: "Market from Jerry's Nations", caption: 'Cosmetics' },
-  { src: '/images/portfolio/art-tower.png', alt: "Nation tower from Jerry's Nations", caption: 'Builds' },
-  { src: '/images/portfolio/art-nation-tower.png', alt: "Tall nation tower from Jerry's Nations", caption: 'Rockets' },
-  { src: '/images/portfolio/art-blue-roof.png', alt: "Blue roof building from Jerry's Nations", caption: 'The Moon' },
-  { src: '/images/portfolio/art-inventory.png', alt: "Jerry's Nations inventory art", caption: 'Items' },
-  { src: '/images/portfolio/art-workstations.png', alt: "Jerry's Nations workstations", caption: 'More Workbenches' },
-  { src: '/images/portfolio/art-citizens.png', alt: 'Citizen and settlement scene', caption: 'NPCs' },
-  { src: '/images/portfolio/art-creature.png', alt: 'Creature character model', caption: 'Robots' },
-  { src: '/images/portfolio/art-dragon.png', alt: 'Red dragon character model', caption: 'Creatures' },
-  { src: '/images/portfolio/art-gold-armor.png', alt: 'Gold armored character art', caption: 'Mechs' },
-  { src: '/images/portfolio/art-gold-armor-side.png', alt: 'Gold armored character side art', caption: 'Even more mechs' },
-  { src: '/images/portfolio/art-pink-citizen.png', alt: 'Pink citizen character art', caption: 'Custom Biomes' },
+  { src: '/public/images/portfolio/art-village.png', alt: "Village houses from Jerry's Nations", caption: 'Custom Workbenches' },
+  { src: '/public/images/portfolio/art-farm-market.png', alt: "Farm and market stands from Jerry's Nations", caption: 'Market' },
+  { src: '/public/images/portfolio/art-nation-box.png', alt: "Nation block from Jerry's Nations", caption: 'Custom Blocks' },
+  { src: '/public/images/portfolio/art-market.png', alt: "Market from Jerry's Nations", caption: 'Cosmetics' },
+  { src: '/public/images/portfolio/art-tower.png', alt: "Nation tower from Jerry's Nations", caption: 'Builds' },
+  { src: '/public/images/portfolio/art-nation-tower.png', alt: "Tall nation tower from Jerry's Nations", caption: 'Rockets' },
+  { src: '/public/images/portfolio/art-blue-roof.png', alt: "Blue roof building from Jerry's Nations", caption: 'The Moon' },
+  { src: '/public/images/portfolio/art-inventory.png', alt: "Jerry's Nations inventory art", caption: 'Items' },
+  { src: '/public/images/portfolio/art-workstations.png', alt: "Jerry's Nations workstations", caption: 'More Workbenches' },
+  { src: '/public/images/portfolio/art-citizens.png', alt: 'Citizen and settlement scene', caption: 'NPCs' },
+  { src: '/public/images/portfolio/art-creature.png', alt: 'Creature character model', caption: 'Robots' },
+  { src: '/public/images/portfolio/art-dragon.png', alt: 'Red dragon character model', caption: 'Creatures' },
+  { src: '/public/images/portfolio/art-gold-armor.png', alt: 'Gold armored character art', caption: 'Mechs' },
+  { src: '/public/images/portfolio/art-gold-armor-side.png', alt: 'Gold armored character side art', caption: 'Even more mechs' },
+  { src: '/public/images/portfolio/art-pink-citizen.png', alt: 'Pink citizen character art', caption: 'Custom Biomes' },
 ]
 
 export default function Portfolio() {
@@ -75,7 +75,7 @@ export default function Portfolio() {
               </div>
             </div>
             <div className="portfolio-hero-image">
-              <img src="/images/projects/nations-flag.png" alt="A nation flag flying over a settlement in Jerry's Nations" />
+              <img src="/public/images/projects/nations-flag.png" alt="A nation flag flying over a settlement in Jerry's Nations" />
               <div className="portfolio-hero-caption">
                 <span>01 / CURRENT WORLD</span>
                 <strong>Raise a nation.<br />Write the history.</strong>
@@ -150,15 +150,15 @@ export default function Portfolio() {
             </div>
             <div className="pitch-gallery">
               <article>
-                <img src="/images/portfolio/nations-quest-ui.png" alt="Quest and citizen interaction interface in Jerry's Nations" loading="lazy" />
+                <img src="/public/images/portfolio/nations-quest-ui.png" alt="Quest and citizen interaction interface in Jerry's Nations" loading="lazy" />
                 <div><p className="portfolio-label">PEOPLE / PROGRESSION</p><h3>Citizens with purpose</h3><p>Meet named citizens, talk and trade with them, respond to requests and quests, and assign professions. Jobs like farming, mining, and crafting connect citizens to the settlement’s daily life. Citizens need food and can be assigned beds.</p></div>
               </article>
               <article>
-                <img src="/images/portfolio/nations-blueprint-ui.png" alt="Construction blueprint interface in Jerry's Nations" loading="lazy" />
+                <img src="/public/images/portfolio/nations-blueprint-ui.png" alt="Construction blueprint interface in Jerry's Nations" loading="lazy" />
                 <div><p className="portfolio-label">BUILDING / MANAGEMENT</p><h3>A nation that grows</h3><p>Manage members, citizens, and settlements from the Leader’s Table. Plan construction, develop settlement types, and expand territory toward a city or fortress.</p></div>
               </article>
               <article>
-                <img src="/images/portfolio/nations-research-ui.png" alt="Research table interface in Jerry's Nations" loading="lazy" />
+                <img src="/public/images/portfolio/nations-research-ui.png" alt="Research table interface in Jerry's Nations" loading="lazy" />
                 <div><p className="portfolio-label">RESEARCH / SHARED STORIES</p><h3>Challenges to face together</h3><p>Train soldiers, organize regiments, research technologies, and defend against marauder raids. Multiplayer nations add shared leadership, alliances, and rivalries to the mix.</p></div>
               </article>
             </div>
@@ -191,7 +191,7 @@ export default function Portfolio() {
             </div>
             <div className="proof-feature">
               <div><p className="portfolio-label">PLAYABLE NOW / MINECRAFT BEDROCK</p><h3>See Jerry’s Nations in action.</h3><p>The existing CurseForge release lets reviewers explore the nation, citizen, settlement, and combat systems firsthand. The Marketplace product described above is a proposal, not an approved Marketplace listing.</p><a className="button button-dark" href={nations}>View the playable release <span aria-hidden="true">↗</span></a></div>
-              <img src="/images/projects/nations-flag.png" alt="A Jerry's Nations flag overlooking a settlement" loading="lazy" />
+              <img src="/public/images/projects/nations-flag.png" alt="A Jerry's Nations flag overlooking a settlement" loading="lazy" />
             </div>
             <article className="trailer-feature">
               <div className="trailer-player">
@@ -230,7 +230,7 @@ export default function Portfolio() {
               </div>
               <div className="more-work-grid">
                 <a className="more-work-card" href="https://www.curseforge.com/minecraft-bedrock/addons/fly-me-to-the-moon-space-exploration" target="_blank" rel="noreferrer">
-                  <img src="/images/portfolio/fly-me-to-the-moon-icon.png" alt="Fly Me to the Moon" />
+                  <img src="/public/images/portfolio/fly-me-to-the-moon-icon.png" alt="Fly Me to the Moon" />
                   <div className="more-work-card-copy">
                     <p>Fly Me to the Moon</p>
                     <span className="more-work-description">Build a rocket and explore a custom lunar dimension in survival.</span>
@@ -242,7 +242,7 @@ export default function Portfolio() {
                   </div>
                 </a>
                 <a className="more-work-card" href="https://www.curseforge.com/minecraft-bedrock/addons/custom-paintings-instant-image-from-web-or-camera-roll" target="_blank" rel="noreferrer">
-                  <img src="/images/portfolio/custom-paintings-icon.png" alt="Custom Paintings" />
+                  <img src="/public/images/portfolio/custom-paintings-icon.png" alt="Custom Paintings" />
                   <div className="more-work-card-copy">
                     <p>Custom Paintings</p>
                     <span className="more-work-description">Turn images from your phone or the web into paintings inside Minecraft.</span>
@@ -250,7 +250,7 @@ export default function Portfolio() {
                   </div>
                 </a>
                 <a className="more-work-card" href="https://www.curseforge.com/minecraft-bedrock/addons/bedrock-arduous-journey" target="_blank" rel="noreferrer">
-                  <img src="/images/portfolio/bedrock-arduous-journey-icon.png" alt="Bedrock Arduous Journey" />
+                  <img src="/public/images/portfolio/bedrock-arduous-journey-icon.png" alt="Bedrock Arduous Journey" />
                   <div className="more-work-card-copy">
                     <p>Bedrock Arduous Journey</p>
                     <span className="more-work-description">A challenge-focused survival add-on that expands exploration, combat, progression, and the difficulty of surviving in Minecraft Bedrock.</span>
@@ -288,7 +288,7 @@ export default function Portfolio() {
               <p>The Frontier shows the multiplayer setting in which Jerry’s Nations is designed to thrive: player-built cities, alliances, rivalries, and shared territory.</p>
             </div>
             <div className="frontier-feature">
-              <img src="/images/portfolio/frontier-harbor.png" alt="A harbor built on The Frontier server" loading="lazy" />
+              <img src="/public/images/portfolio/frontier-harbor.png" alt="A harbor built on The Frontier server" loading="lazy" />
               <div><p className="portfolio-label">THE FRONTIER / COMMUNITY SERVER</p><h3>Stories built together.</h3><p>In one shared, limited-size world, players build cities, form alliances, and create rivalries. Active moderation helps keep the community safe and welcoming.</p><p>A multiplayer settlement gives leadership, diplomacy, territory, and defense systems a real social stage: friends can divide responsibilities while neighboring groups compete or cooperate.</p><a className="portfolio-link" href="https://discord.gg/eEHrqWTaKn">Visit The Frontier ↗</a></div>
             </div>
           </div>
