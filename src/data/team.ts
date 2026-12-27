@@ -10,27 +10,32 @@ export const team: TeamMember[] = [
   {
     name: 'Jerryeatsbeans',
     role: 'Founder & Lead Developer',
-    avatar: '/public/images/team/jerryeatsbeans.png',
+    avatar: '/assets/jerryeatsbeans.gif',
     social: { label: 'X', href: 'https://x.com/jerryeatsbeans' },
   },
   {
     name: 'CapitainePro',
     role: 'Add-on Developer',
-    avatar: '/public/images/team/capitainepro.png',
+    avatar: '/assets/capitainepro.gif',
   },
   {
     name: 'Lupullus',
     role: 'Artist',
-    avatar: '/public/images/team/lupullus.png',
+    avatar: '/assets/lupullus.gif',
   },
   {
     name: 'Rosvoltaz',
     role: 'Artist',
-    avatar: '/public/images/team/rosvoltaz.png',
+    avatar: '/assets/rosvoltaz.gif',
   },
   {
     name: 'VolitantSerpent',
     role: 'Artist',
-    avatar: '/public/images/team/volitantserpent.png',
+    avatar: '/assets/serpent.gif',
+  },
+  {
+    name: 'Kido',
+    role: 'Artist',
+    avatar: '/assets/kido.gif',
   },
 ]

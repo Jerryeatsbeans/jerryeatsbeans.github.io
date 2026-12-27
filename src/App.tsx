@@ -1,8 +1,35 @@
+import { useEffect, useState } from 'react'
 import { projects } from './data/projects'
 import { team } from './data/team'
 import SiteLayout from './components/SiteLayout'
 
 const discord = 'https://discord.gg/vup4jcZguT'
+const animatedTeam = team.filter((member) => member.avatar?.toLowerCase().endsWith('.gif'))
+
+function HeroAvatars() {
+  const [avatars, setAvatars] = useState(() => animatedTeam.slice(0, 3))
+
+  useEffect(() => {
+    const timer = window.setTimeout(() => {
+      const nextAvatars: typeof avatars = []
+      avatars.forEach((previous) => {
+        const available = animatedTeam.filter((member) => !nextAvatars.includes(member))
+        const changed = available.filter((member) => member !== previous)
+        const choices = changed.length ? changed : available
+        const selected = choices[Math.floor(Math.random() * choices.length)]
+        nextAvatars.push(selected)
+      })
+      setAvatars(nextAvatars)
+    }, 3000)
+    return () => window.clearTimeout(timer)
+  }, [avatars])
+
+  return (
+    <div className="proof-avatars" aria-hidden="true">
+      {avatars.map((member) => <img key={member.name} src={member.avatar} alt="" />)}
+    </div>
+  )
+}
 
 function App() {
   return (
@@ -19,9 +46,7 @@ function App() {
                 <a className="text-link" href="#about">A little about us <span aria-hidden="true">↓</span></a>
               </div>
               <div className="hero-proof">
-                <div className="proof-avatars" aria-hidden="true">
-                  {team.slice(0, 3).map((member) => <img key={member.name} src={member.avatar} alt="" />)}
-                </div>
+                <HeroAvatars />
                 <p><strong>Made by players, for players.</strong><br />A small team with big ideas.</p>
               </div>
             </div>

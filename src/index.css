@@ -141,12 +141,12 @@ h1 em, h2 em { font-family: Georgia, serif; font-weight: 400; letter-spacing: -.
 .team { background: #ffffff; }
 .team-grid { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 16px; margin-top: 55px; }
 .team-card { min-width: 0; }
-.team-portrait { position: relative; height: 240px; overflow: hidden; background-color: #f6dce5; background-image: linear-gradient(#ffffff40 1px, transparent 1px), linear-gradient(90deg, #ffffff40 1px, transparent 1px); background-size: 28px 28px; }
+.team-portrait { position: relative; display: flex; align-items: flex-end; justify-content: center; height: 160px; overflow: hidden; background-color: #f6dce5; background-image: linear-gradient(#ffffff40 1px, transparent 1px), linear-gradient(90deg, #ffffff40 1px, transparent 1px); background-size: 28px 28px; }
 .portrait-2 { background-color: #f8e9be; }
 .portrait-3 { background-color: #d4e9f1; }
 .portrait-4 { background-color: #e9ddf2; }
 .portrait-5 { background-color: #d8ebde; }
-.team-portrait img { width: 100%; height: 100%; object-fit: contain; object-position: center bottom; }
+.team-portrait img { width: auto; max-width: 100%; height: 86px; max-height: 100%; object-fit: contain; image-rendering: pixelated; }
 .team-sparkle { position: absolute; right: 15px; bottom: 10px; color: #555555; font-size: 20px; }
 .team-info { position: relative; padding-top: 18px; }
 .team-info h3 { overflow-wrap: anywhere; font-size: 16px; letter-spacing: -.04em; }
@@ -184,7 +184,6 @@ h1 em, h2 em { font-family: Georgia, serif; font-weight: 400; letter-spacing: -.
   .hero h1 { font-size: clamp(52px, 6.5vw, 75px); }
   .hero-image { height: 470px; }
   .project-image { height: 210px; }
-  .team-portrait { height: 190px; }
   .team-info h3 { font-size: 14px; }
 }
 
@@ -222,7 +221,6 @@ h1 em, h2 em { font-family: Georgia, serif; font-weight: 400; letter-spacing: -.
   .about-visual { max-width: 550px; }
   .about-visual > img { height: 390px; }
   .team-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 28px 16px; margin-top: 35px; }
-  .team-portrait { height: clamp(180px, 48vw, 280px); }
   .team-info h3 { font-size: 16px; }
   .community-inner { grid-template-columns: 1fr; gap: 55px; padding-top: 80px; padding-bottom: 90px; }
   .community-mark { width: min(280px, 80%); }
