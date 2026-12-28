@@ -71,7 +71,7 @@ export default function Portfolio() {
               <p className="portfolio-hero-subtitle">A living Minecraft world shaped by citizens, choices, and the stories players build together.</p>
               <div className="portfolio-actions">
                 <a className="button button-lime" href="#portfolio-work">Explore the pitch <span aria-hidden="true">↓</span></a>
-                <a className="text-link" href={nations}>Play the existing add-on <span aria-hidden="true">↗</span></a>
+                <a className="button button-outline" href={nations}>Play the existing add-on <span aria-hidden="true">↗</span></a>
               </div>
             </div>
             <div className="portfolio-hero-image">
@@ -277,26 +277,23 @@ export default function Portfolio() {
                   <p>We helped <strong>MC Companion, a GeyserMC subsidiary</strong>, set up a Bedrock server voting system for its community.</p>
                 </section>
               </div>
+              <div className="frontier-feature">
+                <img src="/public/images/portfolio/frontier-harbor.png" alt="A harbor built on The Frontier Minecraft server" loading="lazy" />
+                <div>
+                  <p className="portfolio-label">THE FRONTIER / MINECRAFT COMMUNITY SERVER</p>
+                  <h4>A server for stories built together.</h4>
+                  <p>The Frontier is a Minecraft community server where players build cities, form alliances, and create rivalries in one shared, limited-size world. Active moderation helps keep the community safe and welcoming.</p>
+                  <p>Players can divide responsibilities, lead settlements, and cooperate or compete with neighboring groups, bringing leadership, diplomacy, territory, and defense to life together.</p>
+                  <a className="button button-dark" href="https://discord.gg/eEHrqWTaKn">Join The Frontier Discord <span aria-hidden="true">↗</span></a>
+                </div>
+              </div>
             </article>
-          </div>
-        </section>
-
-        <section className="frontier-proof section-pad">
-          <div className="container">
-            <div className="section-heading">
-              <div><p className="section-kicker"><span>05 / COMMUNITY IN ACTION</span> <span>✳</span></p><h2>One shared <em>Frontier.</em></h2></div>
-              <p>The Frontier shows the multiplayer setting in which Jerry’s Nations is designed to thrive: player-built cities, alliances, rivalries, and shared territory.</p>
-            </div>
-            <div className="frontier-feature">
-              <img src="/public/images/portfolio/frontier-harbor.png" alt="A harbor built on The Frontier server" loading="lazy" />
-              <div><p className="portfolio-label">THE FRONTIER / COMMUNITY SERVER</p><h3>Stories built together.</h3><p>In one shared, limited-size world, players build cities, form alliances, and create rivalries. Active moderation helps keep the community safe and welcoming.</p><p>A multiplayer settlement gives leadership, diplomacy, territory, and defense systems a real social stage: friends can divide responsibilities while neighboring groups compete or cooperate.</p><a className="portfolio-link" href="https://discord.gg/eEHrqWTaKn">Visit The Frontier ↗</a></div>
-            </div>
           </div>
         </section>
 
         <section className="portfolio-team">
           <div className="container portfolio-team-inner">
-            <div><p className="section-kicker"><span>06 / THE STUDIO</span> <span>✳</span></p><h2>Built by players.<br /><em>Made to last.</em></h2></div>
+            <div><p className="section-kicker"><span>05 / THE STUDIO</span> <span>✳</span></p><h2>Built by players.<br /><em>Made to last.</em></h2></div>
             <div><p>With five years of experience, our developers and artists cover scripting, gameplay systems, UI, entity and block modeling, texturing, testing, and content production.</p>
               <ul className="portfolio-credits">
                 <li><strong>Jerryeatsbeans</strong><span>Lead developer</span></li>

@@ -33,9 +33,9 @@ export default function SiteLayout({ children }: { children: ReactNode }) {
             {navigation.map((item) => (
               <a key={item.href} href={item.href} onClick={() => setMenuOpen(false)}>{item.label}</a>
             ))}
-            <a className="mobile-community" href={discord}>Join the community <span aria-hidden="true">↗</span></a>
+            <a className="button button-lime mobile-community" href={discord}>Join the community <span aria-hidden="true">↗</span></a>
           </nav>
-          <a className="header-cta" href={discord}>Join the community <span aria-hidden="true">↗</span></a>
+          <a className="button button-lime header-cta" href={discord}>Join the community <span aria-hidden="true">↗</span></a>
           <button
             className="menu-toggle"
             type="button"

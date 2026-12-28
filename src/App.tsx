@@ -43,7 +43,7 @@ function App() {
               <p>We make Minecraft add-ons that turn <strong>“what if?”</strong> into your next great adventure.</p>
               <div className="hero-actions">
                 <a className="button button-lime" href="#projects">Explore our add-ons <span aria-hidden="true">↗</span></a>
-                <a className="text-link" href="#about">A little about us <span aria-hidden="true">↓</span></a>
+                <a className="button button-outline" href="#about">A little about us <span aria-hidden="true">↓</span></a>
               </div>
               <div className="hero-proof">
                 <HeroAvatars />
